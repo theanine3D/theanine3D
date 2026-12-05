@@ -5,7 +5,7 @@ I'm a 3D technical artist, Blender addon developer, and 3D design instructor. My
 - 🔭 Fan of open source software and have contributed code to Mozilla.
 - 🧑‍🏫 Background in education, and currently teach 3D design for a living. Specifically, the basics of Blender and 3D modeling.
 - 🪩 3D artist since 2010, using game engines like Source, Unreal, & Unity, so my coding projects are often related to games or 3D.
-- 🕹️ Fun fact: My fave videogames include Chrono Trigger, Phantasy Star Online, Legend of Zelda Majora's Mask, Final Fantasy IX, and Chrono Cross.
+- 🕹️ Fun fact: My fave videogames include Chrono Trigger, Phantasy Star Online, Legend of Zelda Majora's Mask, FF IX, and Chrono Cross.
 - 🛠️ I love a challenge! If you have an interesting suggestion for one of my projects, send it my way.
 
 ## 📫 Connect with me:
